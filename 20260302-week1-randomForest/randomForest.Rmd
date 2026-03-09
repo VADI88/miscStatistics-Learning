@@ -1,0 +1,44 @@
+---
+title: "Feature Selection using randomForest"
+output: html_document
+date: 2026-03-02
+editor_options: 
+  markdown: 
+    wrap: sentence
+---
+
+### What is feature selection?
+
+The process of choosing the subset of predictor that most useful for predicting a target variable
+
+### Why feature selection is importance?
+
+-   Better generalisation: Remove the noisy predictors that can reduce the over-fitting
+
+-   Faster Prediction and training: when they are many predictors.
+
+-   Cheaper data collection: Fewer predictors can reduce measurement easily
+
+-   Similar models : Easily to communicated the models
+
+### What is randomForest?
+
+Ensemble of decision trees.
+Each tree is trained on bootstrap sample( bagging).
+Random splits subset at each split.
+
+-   reduce variance: averaging tree stabilizes predictions variance
+
+-   Nonlinear patterns: Tree captures nonliear relationship
+
+-   interactions: captures interactions without specifying it
+
+-   Robustness: works well with many predictions and mixed types.
+
+### Feature importance
+
+-   Can rank the predictors by their importance in predicting the target variables
+
+-   Permutation importance : randomly permute one predictor and measure the decrease in prediction performance
+
+-   Impurity-based performance: Measures how much a predictor reduces node impurtiy when used for splitting
