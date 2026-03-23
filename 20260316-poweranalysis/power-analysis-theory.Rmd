@@ -1,0 +1,47 @@
+---
+title: "power-analysis-theory"
+output: html_document
+---
+
+Introduction:
+
+-    Power anlaysis provide efficient ways of determine required number of sample size that provide balance between significant effectiveness and resources.
+
+Why sample size matters?
+
+-    Before starting collecting data, we need to identify number of observations should be determined
+
+-   If sample size is too large, we waste time and money
+
+-   if sample size is too small, important effects may not be visible and it will be low statistical power.
+
+What is statistical power? \
+- Probability of detecting true effect
+
+Power = 1- Beta
+
+Beta - Probability of failing to detect true effect.
+
+Common target: Power = 0.8 - 0.9
+
+### Definition - Power Analysis 
+
+-   Estimates the sample size needed to detect an effect before conducting a study
+
+Depends on the following
+
+-   Statistical Power
+
+-   Significance Level (Alpha) : The probability of falsely detecting an effect (Type 1 Error)
+
+-    Effect size: Magnitude of the effect relative to the variability in the data. Effect size that company want to see in Alternate hypothesis.
+
+Characteristics of Sample Size:
+
+Large Sample is required when
+
+1.  The desired statistical Power is higher
+2.  The significance level is smaller
+3.  The excepted effect size is smaller
+
+Smaller sample size is required when it is inverse of above 3
